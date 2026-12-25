@@ -107,13 +107,13 @@ Semantic search that understands compound queries will reduce search-to-purchase
 - Eval harness with 200 adversarial queries, ≥ 97% refusal rate on Reject categories.
 
 ## Reviewers
-- PM owner: @aakash
-- Engineering: @sofia (retrieval), @takeshi (search UI)
-- Design: @mira
-- AI safety: @noor
-- Legal: @hector
-- Data / DS: @aisha
-- Final sign-off for GA: @vpproduct
+- PM owner: @gurava
+- Engineering: @ganesh (retrieval), @prashant (search UI)
+- Design: @vinay
+- AI safety: @scott
+- Legal: @ganesh
+- Data / DS: @ganesh
+- Final sign-off for GA: @mark
 
 ## Owner
-@aakash — PM, Search & Discovery
+@gurava — PM, Search & Discovery
